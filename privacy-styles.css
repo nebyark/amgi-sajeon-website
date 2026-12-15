@@ -2,44 +2,46 @@
 
 .privacy-content {
     padding: 80px 0;
-    background-color: var(--dark-bg);
+    background-color: var(--bg);
     min-height: 100vh;
 }
 
 .content-wrapper {
     max-width: 900px;
     margin: 0 auto;
-    background-color: var(--card-bg);
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--rule);
     padding: 60px;
-    border-radius: var(--border-radius);
+    border-radius: var(--radius-lg);
 }
 
 .content-wrapper h1 {
     font-size: 2.5rem;
     margin-bottom: 10px;
-    color: var(--text-light);
-    font-weight: 700;
+    color: var(--fg);
+    font-weight: 600;
 }
 
 .last-updated {
-    color: var(--text-gray);
+    color: var(--fg-faint);
     margin-bottom: 40px;
     font-size: 0.95rem;
+    font-family: 'RobotoMono', monospace;
 }
 
 .content-wrapper h2 {
     font-size: 1.8rem;
     margin-top: 40px;
     margin-bottom: 20px;
-    color: var(--primary-color);
-    font-weight: 700;
+    color: var(--blue);
+    font-weight: 600;
 }
 
 .content-wrapper h3 {
     font-size: 1.4rem;
     margin-top: 30px;
     margin-bottom: 15px;
-    color: var(--text-light);
+    color: var(--fg);
     font-weight: 600;
 }
 
@@ -47,21 +49,21 @@
     font-size: 1.2rem;
     margin-top: 25px;
     margin-bottom: 12px;
-    color: var(--text-light);
+    color: var(--fg);
     font-weight: 600;
 }
 
 .content-wrapper p {
     margin-bottom: 20px;
     line-height: 1.8;
-    color: var(--text-gray);
+    color: var(--fg-soft);
 }
 
 .content-wrapper ul,
 .content-wrapper ol {
     margin-bottom: 20px;
     margin-left: 25px;
-    color: var(--text-gray);
+    color: var(--fg-soft);
     line-height: 1.8;
 }
 
@@ -78,7 +80,7 @@
 }
 
 .content-wrapper a {
-    color: var(--primary-color);
+    color: var(--blue);
     text-decoration: none;
     transition: opacity 0.3s ease;
 }
@@ -90,18 +92,18 @@
 
 .content-wrapper hr {
     border: none;
-    border-top: 1px solid #444;
+    border-top: 1px solid var(--rule);
     margin: 40px 0;
 }
 
 .content-wrapper strong {
-    color: var(--text-light);
+    color: var(--fg);
     font-weight: 600;
 }
 
 .disclaimer {
     font-size: 0.9rem;
-    color: var(--text-gray);
+    color: var(--fg-faint);
     font-style: italic;
     margin-top: 40px;
 }
@@ -115,14 +117,14 @@
 }
 
 .footer-links a {
-    color: var(--text-gray);
+    color: var(--fg-muted);
     text-decoration: none;
     transition: color 0.3s ease;
     font-size: 0.95rem;
 }
 
 .footer-links a:hover {
-    color: var(--primary-color);
+    color: var(--blue);
 }
 
 /* Responsive Design */
